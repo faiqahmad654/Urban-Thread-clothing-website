@@ -1,12 +1,13 @@
-# Urban-Thread-clothing-website
-A modern clothing brand website built using HTML and CSS, featuring stylish collections for men, women, and kids with individual product pages                    
-Technology used                                                                                                                                                 
+# Urban-Thread-Clothing-Website
 
-Html - CSS
+## Project description
+A modern clothing brand website built using HTML and CSS, featuring stylish collections for men, women, and kids with individual product pages.
 
-Group members                                                                                                                                                 
+## Technology Used
+-HTML
+-CSS
 
-Faiq Ahmad(26F-0032)                                                                                                                                                 
-Hamza Ahmed(26F-0060)                                                                                                                                                 
-Abdul Rafay(26F-0009)                                                                                                                                                 
-
+## Group Members
+1. Abdul Rafay (26F-0009)
+2. Hamza (26F-0060)
+3. Faiq (26F-0032)
