@@ -7,8 +7,6 @@ Html - CSS
 Group members                                                                                                                                                 
 
 Faiq Ahmad(26F-0032)                                                                                                                                                 
-
 Hamza Ahmed(26F-0060)                                                                                                                                                 
-
 Abdul Rafay(26F-0009)                                                                                                                                                 
 
